@@ -1,0 +1,9 @@
+# Tested with Python 3.10.4
+# python -m pip install -r requirements.txt 
+# In VS code terminal run the above command to install the packages 
+pandas
+numpy
+matplotlib
+scikit-learn
+ipykernel
+nbformat
