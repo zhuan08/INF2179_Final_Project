@@ -1,4 +1,4 @@
-# Tested with Python 3.10.4
+# Tested with Python 3.15.2
 # python -m pip install -r requirements.txt 
 # In VS code terminal run the above command to install the packages 
 pandas
